@@ -1,0 +1,1 @@
+"torch.cuda.max_memory_allocated() includes allocations already present at the measurement window (model weights and inputs); it is not an inference-only incremental figure"

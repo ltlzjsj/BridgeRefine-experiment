@@ -1,0 +1,48 @@
+{
+  "experiment": {
+    "experiment_id": "A5_rgm_wav_nopda",
+    "prior_type": "official_selfrdb",
+    "fusion_mode": "rgm",
+    "use_diff": true,
+    "lambda_wav": 0.3,
+    "pda_prob": 0.0,
+    "purpose": "RGM plus wavelet constraints without prior degradation.",
+    "trainable": true
+  },
+  "split": "test",
+  "data_range": 2.0,
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "checkpoint": "D:\\Cross-modal conversion\\runs_bridgerefine_v2\\A5_rgm_wav_nopda\\best.pt",
+  "ours": {
+    "summary": {
+      "psnr": {
+        "mean": 20.381689932973778,
+        "std": 1.4995541371756291,
+        "median": 20.68680794937442,
+        "patients": 18
+      },
+      "ssim": {
+        "mean": 0.8006920929205975,
+        "std": 0.04229590707631849,
+        "median": 0.8076763933070485,
+        "patients": 18
+      },
+      "mae": {
+        "mean": 0.08825553980741013,
+        "std": 0.020575010514577025,
+        "median": 0.08078179787692766,
+        "patients": 18
+      },
+      "lpips": {
+        "mean": 0.10103064819423263,
+        "std": 0.022398043042906778,
+        "median": 0.09733318427604885,
+        "patients": 18
+      }
+    },
+    "slice_count": 3415,
+    "patient_count": 18,
+    "loss_note": "MAE is a normalized image error, not HU."
+  }
+}

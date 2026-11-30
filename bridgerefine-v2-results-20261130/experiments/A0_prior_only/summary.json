@@ -1,0 +1,48 @@
+{
+  "experiment": {
+    "experiment_id": "A0_prior_only",
+    "prior_type": "official_selfrdb",
+    "fusion_mode": null,
+    "use_diff": false,
+    "lambda_wav": 0.0,
+    "pda_prob": 0.0,
+    "purpose": "Frozen Official SelfRDB prior without a refiner.",
+    "trainable": false
+  },
+  "split": "test",
+  "data_range": 2.0,
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "checkpoint": null,
+  "ours": {
+    "summary": {
+      "psnr": {
+        "mean": 19.194643206468818,
+        "std": 1.3907450586948338,
+        "median": 19.44088799255063,
+        "patients": 18
+      },
+      "ssim": {
+        "mean": 0.7798309123554112,
+        "std": 0.04258876145009891,
+        "median": 0.7862598033025566,
+        "patients": 18
+      },
+      "mae": {
+        "mean": 0.10005094787156629,
+        "std": 0.021929554633594653,
+        "median": 0.0925357374896956,
+        "patients": 18
+      },
+      "lpips": {
+        "mean": 0.08457187128933723,
+        "std": 0.0187186630853114,
+        "median": 0.0791602661660433,
+        "patients": 18
+      }
+    },
+    "slice_count": 3415,
+    "patient_count": 18,
+    "loss_note": "MAE is a normalized image error, not HU."
+  }
+}

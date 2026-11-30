@@ -1,0 +1,545 @@
+{
+  "main_table": [
+    {
+      "table": "main",
+      "experiment_id": "P1_gan_concat",
+      "prior_type": "gan",
+      "fusion_mode": "concat",
+      "lambda_wav": 0.0,
+      "pda_prob": 0.0,
+      "patients": 18,
+      "slices": 3415,
+      "psnr_mean": 20.111788587081257,
+      "psnr_std": 1.5164097170511381,
+      "ssim_mean": 0.7956968699522661,
+      "ssim_std": 0.04289607684280758,
+      "mae_mean": 0.09279789832492802,
+      "mae_std": 0.021260758118531932,
+      "lpips_mean": 0.09204293100826035,
+      "lpips_std": 0.020714695642131756
+    },
+    {
+      "table": "main",
+      "experiment_id": "P1_gan_ours",
+      "prior_type": "gan",
+      "fusion_mode": "rgm",
+      "lambda_wav": 0.3,
+      "pda_prob": 0.35,
+      "patients": 18,
+      "slices": 3415,
+      "psnr_mean": 20.238741399677778,
+      "psnr_std": 1.5163782231423386,
+      "ssim_mean": 0.7941982652258859,
+      "ssim_std": 0.04353016820200941,
+      "mae_mean": 0.09097479420362024,
+      "mae_std": 0.02143172825015518,
+      "lpips_mean": 0.10372233528452043,
+      "lpips_std": 0.020605683271301994
+    },
+    {
+      "table": "main",
+      "experiment_id": "P2_bbdm_concat",
+      "prior_type": "bbdm",
+      "fusion_mode": "concat",
+      "lambda_wav": 0.0,
+      "pda_prob": 0.0,
+      "patients": 18,
+      "slices": 3415,
+      "psnr_mean": 20.223071125270376,
+      "psnr_std": 1.3567687318089066,
+      "ssim_mean": 0.7961007070544722,
+      "ssim_std": 0.04173242932687905,
+      "mae_mean": 0.0909161307322965,
+      "mae_std": 0.019683104981052486,
+      "lpips_mean": 0.10359301276109265,
+      "lpips_std": 0.02054541496868825
+    },
+    {
+      "table": "main",
+      "experiment_id": "P2_bbdm_ours",
+      "prior_type": "bbdm",
+      "fusion_mode": "rgm",
+      "lambda_wav": 0.3,
+      "pda_prob": 0.35,
+      "patients": 18,
+      "slices": 3415,
+      "psnr_mean": 20.35453830697155,
+      "psnr_std": 1.4494105263992043,
+      "ssim_mean": 0.7928552928358747,
+      "ssim_std": 0.045530896129834,
+      "mae_mean": 0.09149268269812687,
+      "mae_std": 0.021242078492103335,
+      "lpips_mean": 0.11034889359266047,
+      "lpips_std": 0.02256226364270645
+    },
+    {
+      "table": "main",
+      "experiment_id": "P3_selfrdb_concat",
+      "prior_type": "official_selfrdb",
+      "fusion_mode": "concat",
+      "lambda_wav": 0.0,
+      "pda_prob": 0.0,
+      "patients": 18,
+      "slices": 3415,
+      "psnr_mean": 20.248777470132744,
+      "psnr_std": 1.4551029901703671,
+      "ssim_mean": 0.8004293911236938,
+      "ssim_std": 0.04178591514789627,
+      "mae_mean": 0.08922493854295044,
+      "mae_std": 0.020421638398647052,
+      "lpips_mean": 0.09436792614892077,
+      "lpips_std": 0.021560058328447373
+    },
+    {
+      "table": "main",
+      "experiment_id": "P3_selfrdb_ours",
+      "prior_type": "official_selfrdb",
+      "fusion_mode": "rgm",
+      "lambda_wav": 0.3,
+      "pda_prob": 0.35,
+      "patients": 18,
+      "slices": 3415,
+      "psnr_mean": 20.44123213400938,
+      "psnr_std": 1.479128539466148,
+      "ssim_mean": 0.7994304750871476,
+      "ssim_std": 0.04230174120188522,
+      "mae_mean": 0.09028771919858654,
+      "mae_std": 0.019959399133548883,
+      "lpips_mean": 0.10700705501626591,
+      "lpips_std": 0.02325627149783294
+    }
+  ],
+  "ablation_table": [
+    {
+      "table": "ablation",
+      "experiment_id": "A0_prior_only",
+      "prior_type": "official_selfrdb",
+      "fusion_mode": null,
+      "lambda_wav": 0.0,
+      "pda_prob": 0.0,
+      "patients": 18,
+      "slices": 3415,
+      "psnr_mean": 19.194643206468818,
+      "psnr_std": 1.3907450586948338,
+      "ssim_mean": 0.7798309123554112,
+      "ssim_std": 0.04258876145009891,
+      "mae_mean": 0.10005094787156629,
+      "mae_std": 0.021929554633594653,
+      "lpips_mean": 0.08457187128933723,
+      "lpips_std": 0.0187186630853114
+    },
+    {
+      "table": "ablation",
+      "experiment_id": "A1_no_bypass",
+      "prior_type": "official_selfrdb",
+      "fusion_mode": "no_bypass",
+      "lambda_wav": 0.0,
+      "pda_prob": 0.0,
+      "patients": 18,
+      "slices": 3415,
+      "psnr_mean": 19.922406512746722,
+      "psnr_std": 1.3844419603050764,
+      "ssim_mean": 0.7895740493019509,
+      "ssim_std": 0.04139455934437912,
+      "mae_mean": 0.09311555066254816,
+      "mae_std": 0.020680744609143417,
+      "lpips_mean": 0.10183716886714499,
+      "lpips_std": 0.022701199406263497
+    },
+    {
+      "table": "ablation",
+      "experiment_id": "A2_base_concat",
+      "prior_type": "official_selfrdb",
+      "fusion_mode": "concat",
+      "lambda_wav": 0.0,
+      "pda_prob": 0.0,
+      "patients": 18,
+      "slices": 3415,
+      "psnr_mean": 20.248777470132744,
+      "psnr_std": 1.4551029901703671,
+      "ssim_mean": 0.8004293911236938,
+      "ssim_std": 0.04178591514789627,
+      "mae_mean": 0.08922493854295044,
+      "mae_std": 0.020421638398647052,
+      "lpips_mean": 0.09436792614892077,
+      "lpips_std": 0.021560058328447373
+    },
+    {
+      "table": "ablation",
+      "experiment_id": "A3_rgm_nodiff",
+      "prior_type": "official_selfrdb",
+      "fusion_mode": "rgm",
+      "lambda_wav": 0.0,
+      "pda_prob": 0.35,
+      "patients": 18,
+      "slices": 3415,
+      "psnr_mean": 20.38631489085177,
+      "psnr_std": 1.4661241716315123,
+      "ssim_mean": 0.7988663633521352,
+      "ssim_std": 0.042434865356714487,
+      "mae_mean": 0.08919922800237486,
+      "mae_std": 0.020324037760354935,
+      "lpips_mean": 0.09571808264984302,
+      "lpips_std": 0.022032393599511323
+    },
+    {
+      "table": "ablation",
+      "experiment_id": "A4_rgm_only",
+      "prior_type": "official_selfrdb",
+      "fusion_mode": "rgm",
+      "lambda_wav": 0.0,
+      "pda_prob": 0.35,
+      "patients": 18,
+      "slices": 3415,
+      "psnr_mean": 20.334254244707488,
+      "psnr_std": 1.4561832176606626,
+      "ssim_mean": 0.8002285603455618,
+      "ssim_std": 0.041394070885360984,
+      "mae_mean": 0.08983940145568975,
+      "mae_std": 0.020111343746603706,
+      "lpips_mean": 0.09716012625538006,
+      "lpips_std": 0.021473712980879585
+    },
+    {
+      "table": "ablation",
+      "experiment_id": "A5_rgm_wav_nopda",
+      "prior_type": "official_selfrdb",
+      "fusion_mode": "rgm",
+      "lambda_wav": 0.3,
+      "pda_prob": 0.0,
+      "patients": 18,
+      "slices": 3415,
+      "psnr_mean": 20.381689932973778,
+      "psnr_std": 1.4995541371756291,
+      "ssim_mean": 0.8006920929205975,
+      "ssim_std": 0.04229590707631849,
+      "mae_mean": 0.08825553980741013,
+      "mae_std": 0.020575010514577025,
+      "lpips_mean": 0.10103064819423263,
+      "lpips_std": 0.022398043042906778
+    },
+    {
+      "table": "ablation",
+      "experiment_id": "A6_full",
+      "prior_type": "official_selfrdb",
+      "fusion_mode": "rgm",
+      "lambda_wav": 0.3,
+      "pda_prob": 0.35,
+      "patients": 18,
+      "slices": 3415,
+      "psnr_mean": 20.44123213400938,
+      "psnr_std": 1.479128539466148,
+      "ssim_mean": 0.7994304750871476,
+      "ssim_std": 0.04230174120188522,
+      "mae_mean": 0.09028771919858654,
+      "mae_std": 0.019959399133548883,
+      "lpips_mean": 0.10700705501626591,
+      "lpips_std": 0.02325627149783294
+    }
+  ],
+  "paired_comparisons": {
+    "eval_P1_gan_ours_vs_P1_gan_concat": {
+      "ours": {
+        "psnr": {
+          "mean": 20.238741399677778,
+          "std": 1.5163782231423386,
+          "median": 20.550198389641984,
+          "patients": 18
+        },
+        "ssim": {
+          "mean": 0.7941982652258859,
+          "std": 0.04353016820200941,
+          "median": 0.8028075184452204,
+          "patients": 18
+        },
+        "mae": {
+          "mean": 0.09097479420362024,
+          "std": 0.02143172825015518,
+          "median": 0.08188458913243551,
+          "patients": 18
+        },
+        "lpips": {
+          "mean": 0.10372233528452043,
+          "std": 0.020605683271301994,
+          "median": 0.09779802557297787,
+          "patients": 18
+        }
+      },
+      "baseline": {
+        "psnr": {
+          "mean": 20.111788587081257,
+          "std": 1.5164097170511381,
+          "median": 20.369392847876483,
+          "patients": 18
+        },
+        "ssim": {
+          "mean": 0.7956968699522661,
+          "std": 0.04289607684280758,
+          "median": 0.8056278000510886,
+          "patients": 18
+        },
+        "mae": {
+          "mean": 0.09279789832492802,
+          "std": 0.021260758118531932,
+          "median": 0.08390957805451082,
+          "patients": 18
+        },
+        "lpips": {
+          "mean": 0.09204293100826035,
+          "std": 0.020714695642131756,
+          "median": 0.08636255841983863,
+          "patients": 18
+        }
+      },
+      "comparisons": {
+        "psnr": {
+          "metric": "psnr",
+          "patients": 18,
+          "mean_delta": 0.12695281259651736,
+          "median_delta": 0.1268320892574657,
+          "improved": 18,
+          "improved_fraction": 1.0,
+          "p_value": 7.62939453125e-06,
+          "significance": "***",
+          "test": "two-sided Wilcoxon signed-rank"
+        },
+        "ssim": {
+          "metric": "ssim",
+          "patients": 18,
+          "mean_delta": -0.001498604726380168,
+          "median_delta": -0.0018070861091665225,
+          "improved": 4,
+          "improved_fraction": 0.2222222222222222,
+          "p_value": 0.0047454833984375,
+          "significance": "**",
+          "test": "two-sided Wilcoxon signed-rank"
+        },
+        "mae": {
+          "metric": "mae",
+          "patients": 18,
+          "mean_delta": -0.0018231041213077807,
+          "median_delta": -0.0017370991626857457,
+          "improved": 1,
+          "improved_fraction": 0.05555555555555555,
+          "p_value": 1.52587890625e-05,
+          "significance": "***",
+          "test": "two-sided Wilcoxon signed-rank"
+        },
+        "lpips": {
+          "metric": "lpips",
+          "patients": 18,
+          "mean_delta": 0.011679404276260099,
+          "median_delta": 0.011390981844299007,
+          "improved": 0,
+          "improved_fraction": 0.0,
+          "p_value": 7.62939453125e-06,
+          "significance": "***",
+          "test": "two-sided Wilcoxon signed-rank"
+        }
+      },
+      "speed_benchmark": null
+    },
+    "eval_P2_bbdm_ours_vs_P2_bbdm_concat": {
+      "ours": {
+        "psnr": {
+          "mean": 20.35453830697155,
+          "std": 1.4494105263992043,
+          "median": 20.97079771522704,
+          "patients": 18
+        },
+        "ssim": {
+          "mean": 0.7928552928358747,
+          "std": 0.045530896129834,
+          "median": 0.8047672886062752,
+          "patients": 18
+        },
+        "mae": {
+          "mean": 0.09149268269812687,
+          "std": 0.021242078492103335,
+          "median": 0.08158117973986544,
+          "patients": 18
+        },
+        "lpips": {
+          "mean": 0.11034889359266047,
+          "std": 0.02256226364270645,
+          "median": 0.10650643929291298,
+          "patients": 18
+        }
+      },
+      "baseline": {
+        "psnr": {
+          "mean": 20.223071125270376,
+          "std": 1.3567687318089066,
+          "median": 20.639807900279767,
+          "patients": 18
+        },
+        "ssim": {
+          "mean": 0.7961007070544722,
+          "std": 0.04173242932687905,
+          "median": 0.8066042644419611,
+          "patients": 18
+        },
+        "mae": {
+          "mean": 0.0909161307322965,
+          "std": 0.019683104981052486,
+          "median": 0.08178590986524062,
+          "patients": 18
+        },
+        "lpips": {
+          "mean": 0.10359301276109265,
+          "std": 0.02054541496868825,
+          "median": 0.09879049094046886,
+          "patients": 18
+        }
+      },
+      "comparisons": {
+        "psnr": {
+          "metric": "psnr",
+          "patients": 18,
+          "mean_delta": 0.13146718170117527,
+          "median_delta": 0.09253068444793477,
+          "improved": 12,
+          "improved_fraction": 0.6666666666666666,
+          "p_value": 0.03423309326171875,
+          "significance": "*",
+          "test": "two-sided Wilcoxon signed-rank"
+        },
+        "ssim": {
+          "metric": "ssim",
+          "patients": 18,
+          "mean_delta": -0.00324541421859742,
+          "median_delta": -0.0015321859816848082,
+          "improved": 6,
+          "improved_fraction": 0.3333333333333333,
+          "p_value": 0.11870574951171875,
+          "significance": "ns",
+          "test": "two-sided Wilcoxon signed-rank"
+        },
+        "mae": {
+          "metric": "mae",
+          "patients": 18,
+          "mean_delta": 0.000576551965830357,
+          "median_delta": 2.5578612443399873e-06,
+          "improved": 9,
+          "improved_fraction": 0.5,
+          "p_value": 0.83172607421875,
+          "significance": "ns",
+          "test": "two-sided Wilcoxon signed-rank"
+        },
+        "lpips": {
+          "metric": "lpips",
+          "patients": 18,
+          "mean_delta": 0.006755880831567793,
+          "median_delta": 0.006947753254805393,
+          "improved": 2,
+          "improved_fraction": 0.1111111111111111,
+          "p_value": 3.814697265625e-05,
+          "significance": "***",
+          "test": "two-sided Wilcoxon signed-rank"
+        }
+      },
+      "speed_benchmark": null
+    },
+    "eval_P3_selfrdb_ours_vs_P3_selfrdb_concat": {
+      "ours": {
+        "psnr": {
+          "mean": 20.44123213400938,
+          "std": 1.479128539466148,
+          "median": 20.773890951907998,
+          "patients": 18
+        },
+        "ssim": {
+          "mean": 0.7994304750871476,
+          "std": 0.04230174120188522,
+          "median": 0.8052902466282543,
+          "patients": 18
+        },
+        "mae": {
+          "mean": 0.09028771919858654,
+          "std": 0.019959399133548883,
+          "median": 0.08332138697437916,
+          "patients": 18
+        },
+        "lpips": {
+          "mean": 0.10700705501626591,
+          "std": 0.02325627149783294,
+          "median": 0.10392783346574308,
+          "patients": 18
+        }
+      },
+      "baseline": {
+        "psnr": {
+          "mean": 20.248777470132744,
+          "std": 1.4551029901703671,
+          "median": 20.5555058334813,
+          "patients": 18
+        },
+        "ssim": {
+          "mean": 0.8004293911236938,
+          "std": 0.04178591514789627,
+          "median": 0.8078254442882868,
+          "patients": 18
+        },
+        "mae": {
+          "mean": 0.08922493854295044,
+          "std": 0.020421638398647052,
+          "median": 0.08147078673208803,
+          "patients": 18
+        },
+        "lpips": {
+          "mean": 0.09436792614892077,
+          "std": 0.021560058328447373,
+          "median": 0.08897433282355213,
+          "patients": 18
+        }
+      },
+      "comparisons": {
+        "psnr": {
+          "metric": "psnr",
+          "patients": 18,
+          "mean_delta": 0.1924546638766359,
+          "median_delta": 0.16071475856595185,
+          "improved": 18,
+          "improved_fraction": 1.0,
+          "p_value": 7.62939453125e-06,
+          "significance": "***",
+          "test": "two-sided Wilcoxon signed-rank"
+        },
+        "ssim": {
+          "metric": "ssim",
+          "patients": 18,
+          "mean_delta": -0.0009989160365463255,
+          "median_delta": -0.0012455745581902988,
+          "improved": 4,
+          "improved_fraction": 0.2222222222222222,
+          "p_value": 0.06653594970703125,
+          "significance": "ns",
+          "test": "two-sided Wilcoxon signed-rank"
+        },
+        "mae": {
+          "metric": "mae",
+          "patients": 18,
+          "mean_delta": 0.0010627806556360875,
+          "median_delta": 0.001335694105121847,
+          "improved": 15,
+          "improved_fraction": 0.8333333333333334,
+          "p_value": 0.0005340576171875,
+          "significance": "***",
+          "test": "two-sided Wilcoxon signed-rank"
+        },
+        "lpips": {
+          "metric": "lpips",
+          "patients": 18,
+          "mean_delta": 0.012639128867345155,
+          "median_delta": 0.012715087895833602,
+          "improved": 0,
+          "improved_fraction": 0.0,
+          "p_value": 7.62939453125e-06,
+          "significance": "***",
+          "test": "two-sided Wilcoxon signed-rank"
+        }
+      },
+      "speed_benchmark": null
+    }
+  }
+}

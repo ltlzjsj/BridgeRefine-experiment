@@ -1,0 +1,48 @@
+{
+  "experiment": {
+    "experiment_id": "P3_selfrdb_concat",
+    "prior_type": "official_selfrdb",
+    "fusion_mode": "concat",
+    "use_diff": false,
+    "lambda_wav": 0.0,
+    "pda_prob": 0.0,
+    "purpose": "Traditional two-stage Official SelfRDB prior baseline.",
+    "trainable": true
+  },
+  "split": "test",
+  "data_range": 2.0,
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "checkpoint": "D:\\Cross-modal conversion\\runs_bridgerefine_v2\\P3_selfrdb_concat\\best.pt",
+  "ours": {
+    "summary": {
+      "psnr": {
+        "mean": 20.248777470132744,
+        "std": 1.4551029901703671,
+        "median": 20.5555058334813,
+        "patients": 18
+      },
+      "ssim": {
+        "mean": 0.8004293911236938,
+        "std": 0.04178591514789627,
+        "median": 0.8078254442882868,
+        "patients": 18
+      },
+      "mae": {
+        "mean": 0.08922493854295044,
+        "std": 0.020421638398647052,
+        "median": 0.08147078673208803,
+        "patients": 18
+      },
+      "lpips": {
+        "mean": 0.09436792614892077,
+        "std": 0.021560058328447373,
+        "median": 0.08897433282355213,
+        "patients": 18
+      }
+    },
+    "slice_count": 3415,
+    "patient_count": 18,
+    "loss_note": "MAE is a normalized image error, not HU."
+  }
+}

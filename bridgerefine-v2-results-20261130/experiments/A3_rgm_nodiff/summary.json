@@ -1,0 +1,48 @@
+{
+  "experiment": {
+    "experiment_id": "A3_rgm_nodiff",
+    "prior_type": "official_selfrdb",
+    "fusion_mode": "rgm",
+    "use_diff": false,
+    "lambda_wav": 0.0,
+    "pda_prob": 0.35,
+    "purpose": "RGM without the explicit CT-prior feature difference.",
+    "trainable": true
+  },
+  "split": "test",
+  "data_range": 2.0,
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "checkpoint": "D:\\Cross-modal conversion\\runs_bridgerefine_v2\\A3_rgm_nodiff\\best.pt",
+  "ours": {
+    "summary": {
+      "psnr": {
+        "mean": 20.38631489085177,
+        "std": 1.4661241716315123,
+        "median": 20.806685859988434,
+        "patients": 18
+      },
+      "ssim": {
+        "mean": 0.7988663633521352,
+        "std": 0.042434865356714487,
+        "median": 0.8053282941430218,
+        "patients": 18
+      },
+      "mae": {
+        "mean": 0.08919922800237486,
+        "std": 0.020324037760354935,
+        "median": 0.0818540357864947,
+        "patients": 18
+      },
+      "lpips": {
+        "mean": 0.09571808264984302,
+        "std": 0.022032393599511323,
+        "median": 0.0900378816887245,
+        "patients": 18
+      }
+    },
+    "slice_count": 3415,
+    "patient_count": 18,
+    "loss_note": "MAE is a normalized image error, not HU."
+  }
+}

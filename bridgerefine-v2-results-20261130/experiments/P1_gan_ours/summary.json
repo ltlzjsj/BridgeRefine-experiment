@@ -1,0 +1,48 @@
+{
+  "experiment": {
+    "experiment_id": "P1_gan_ours",
+    "prior_type": "gan",
+    "fusion_mode": "rgm",
+    "use_diff": true,
+    "lambda_wav": 0.3,
+    "pda_prob": 0.35,
+    "purpose": "RGM and wavelet constraints with the weak GAN prior.",
+    "trainable": true
+  },
+  "split": "test",
+  "data_range": 2.0,
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "checkpoint": "D:\\Cross-modal conversion\\runs_bridgerefine_v2\\P1_gan_ours\\best.pt",
+  "ours": {
+    "summary": {
+      "psnr": {
+        "mean": 20.238741399677778,
+        "std": 1.5163782231423386,
+        "median": 20.550198389641984,
+        "patients": 18
+      },
+      "ssim": {
+        "mean": 0.7941982652258859,
+        "std": 0.04353016820200941,
+        "median": 0.8028075184452204,
+        "patients": 18
+      },
+      "mae": {
+        "mean": 0.09097479420362024,
+        "std": 0.02143172825015518,
+        "median": 0.08188458913243551,
+        "patients": 18
+      },
+      "lpips": {
+        "mean": 0.10372233528452043,
+        "std": 0.020605683271301994,
+        "median": 0.09779802557297787,
+        "patients": 18
+      }
+    },
+    "slice_count": 3415,
+    "patient_count": 18,
+    "loss_note": "MAE is a normalized image error, not HU."
+  }
+}

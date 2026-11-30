@@ -1,0 +1,135 @@
+{
+  "experiment": {
+    "experiment_id": "P2_bbdm_ours",
+    "prior_type": "bbdm",
+    "fusion_mode": "rgm",
+    "use_diff": true,
+    "lambda_wav": 0.3,
+    "pda_prob": 0.35,
+    "purpose": "RGM and wavelet constraints with the local BBDM prior.",
+    "trainable": true
+  },
+  "split": "test",
+  "data_range": 2.0,
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "checkpoint": "D:\\Cross-modal conversion\\runs_bridgerefine_v2\\P2_bbdm_ours\\best.pt",
+  "ours": {
+    "summary": {
+      "psnr": {
+        "mean": 20.35453830697155,
+        "std": 1.4494105263992043,
+        "median": 20.97079771522704,
+        "patients": 18
+      },
+      "ssim": {
+        "mean": 0.7928552928358747,
+        "std": 0.045530896129834,
+        "median": 0.8047672886062752,
+        "patients": 18
+      },
+      "mae": {
+        "mean": 0.09149268269812687,
+        "std": 0.021242078492103335,
+        "median": 0.08158117973986544,
+        "patients": 18
+      },
+      "lpips": {
+        "mean": 0.11034889359266047,
+        "std": 0.02256226364270645,
+        "median": 0.10650643929291298,
+        "patients": 18
+      }
+    },
+    "slice_count": 3415,
+    "patient_count": 18,
+    "loss_note": "MAE is a normalized image error, not HU."
+  },
+  "baseline": {
+    "experiment": {
+      "experiment_id": "P2_bbdm_concat",
+      "prior_type": "bbdm",
+      "fusion_mode": "concat",
+      "use_diff": false,
+      "lambda_wav": 0.0,
+      "pda_prob": 0.0,
+      "purpose": "Traditional two-stage local BBDM-prior baseline.",
+      "trainable": true
+    },
+    "checkpoint": "D:\\Cross-modal conversion\\runs_bridgerefine_v2\\P2_bbdm_concat\\best.pt",
+    "summary": {
+      "psnr": {
+        "mean": 20.223071125270376,
+        "std": 1.3567687318089066,
+        "median": 20.639807900279767,
+        "patients": 18
+      },
+      "ssim": {
+        "mean": 0.7961007070544722,
+        "std": 0.04173242932687905,
+        "median": 0.8066042644419611,
+        "patients": 18
+      },
+      "mae": {
+        "mean": 0.0909161307322965,
+        "std": 0.019683104981052486,
+        "median": 0.08178590986524062,
+        "patients": 18
+      },
+      "lpips": {
+        "mean": 0.10359301276109265,
+        "std": 0.02054541496868825,
+        "median": 0.09879049094046886,
+        "patients": 18
+      }
+    },
+    "slice_count": 3415,
+    "patient_count": 18
+  },
+  "paired_comparisons": {
+    "psnr": {
+      "metric": "psnr",
+      "patients": 18,
+      "mean_delta": 0.13146718170117527,
+      "median_delta": 0.09253068444793477,
+      "improved": 12,
+      "improved_fraction": 0.6666666666666666,
+      "p_value": 0.03423309326171875,
+      "significance": "*",
+      "test": "two-sided Wilcoxon signed-rank"
+    },
+    "ssim": {
+      "metric": "ssim",
+      "patients": 18,
+      "mean_delta": -0.00324541421859742,
+      "median_delta": -0.0015321859816848082,
+      "improved": 6,
+      "improved_fraction": 0.3333333333333333,
+      "p_value": 0.11870574951171875,
+      "significance": "ns",
+      "test": "two-sided Wilcoxon signed-rank"
+    },
+    "mae": {
+      "metric": "mae",
+      "patients": 18,
+      "mean_delta": 0.000576551965830357,
+      "median_delta": 2.5578612443399873e-06,
+      "improved": 9,
+      "improved_fraction": 0.5,
+      "p_value": 0.83172607421875,
+      "significance": "ns",
+      "test": "two-sided Wilcoxon signed-rank"
+    },
+    "lpips": {
+      "metric": "lpips",
+      "patients": 18,
+      "mean_delta": 0.006755880831567793,
+      "median_delta": 0.006947753254805393,
+      "improved": 2,
+      "improved_fraction": 0.1111111111111111,
+      "p_value": 3.814697265625e-05,
+      "significance": "***",
+      "test": "two-sided Wilcoxon signed-rank"
+    }
+  }
+}

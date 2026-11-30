@@ -1,0 +1,48 @@
+{
+  "experiment": {
+    "experiment_id": "A1_no_bypass",
+    "prior_type": "official_selfrdb",
+    "fusion_mode": "no_bypass",
+    "use_diff": false,
+    "lambda_wav": 0.0,
+    "pda_prob": 0.0,
+    "purpose": "Remove the CT structural bypass.",
+    "trainable": true
+  },
+  "split": "test",
+  "data_range": 2.0,
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "checkpoint": "D:\\Cross-modal conversion\\runs_bridgerefine_v2\\A1_no_bypass\\best.pt",
+  "ours": {
+    "summary": {
+      "psnr": {
+        "mean": 19.922406512746722,
+        "std": 1.3844419603050764,
+        "median": 20.209894857502945,
+        "patients": 18
+      },
+      "ssim": {
+        "mean": 0.7895740493019509,
+        "std": 0.04139455934437912,
+        "median": 0.7972818795949888,
+        "patients": 18
+      },
+      "mae": {
+        "mean": 0.09311555066254816,
+        "std": 0.020680744609143417,
+        "median": 0.08492399128668605,
+        "patients": 18
+      },
+      "lpips": {
+        "mean": 0.10183716886714499,
+        "std": 0.022701199406263497,
+        "median": 0.09642786221071532,
+        "patients": 18
+      }
+    },
+    "slice_count": 3415,
+    "patient_count": 18,
+    "loss_note": "MAE is a normalized image error, not HU."
+  }
+}

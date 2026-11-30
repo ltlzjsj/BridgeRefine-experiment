@@ -1,0 +1,48 @@
+{
+  "experiment": {
+    "experiment_id": "P2_bbdm_ours",
+    "prior_type": "bbdm",
+    "fusion_mode": "rgm",
+    "use_diff": true,
+    "lambda_wav": 0.3,
+    "pda_prob": 0.35,
+    "purpose": "RGM and wavelet constraints with the local BBDM prior.",
+    "trainable": true
+  },
+  "split": "test",
+  "data_range": 2.0,
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "checkpoint": "D:\\Cross-modal conversion\\runs_bridgerefine_v2\\P2_bbdm_ours\\best.pt",
+  "ours": {
+    "summary": {
+      "psnr": {
+        "mean": 20.35453830697155,
+        "std": 1.4494105263992043,
+        "median": 20.97079771522704,
+        "patients": 18
+      },
+      "ssim": {
+        "mean": 0.7928552928358747,
+        "std": 0.045530896129834,
+        "median": 0.8047672886062752,
+        "patients": 18
+      },
+      "mae": {
+        "mean": 0.09149268269812687,
+        "std": 0.021242078492103335,
+        "median": 0.08158117973986544,
+        "patients": 18
+      },
+      "lpips": {
+        "mean": 0.11034889359266047,
+        "std": 0.02256226364270645,
+        "median": 0.10650643929291298,
+        "patients": 18
+      }
+    },
+    "slice_count": 3415,
+    "patient_count": 18,
+    "loss_note": "MAE is a normalized image error, not HU."
+  }
+}

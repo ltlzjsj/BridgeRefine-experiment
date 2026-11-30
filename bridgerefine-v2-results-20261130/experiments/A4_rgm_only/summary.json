@@ -1,0 +1,48 @@
+{
+  "experiment": {
+    "experiment_id": "A4_rgm_only",
+    "prior_type": "official_selfrdb",
+    "fusion_mode": "rgm",
+    "use_diff": true,
+    "lambda_wav": 0.0,
+    "pda_prob": 0.35,
+    "purpose": "Complete RGM without the wavelet objective.",
+    "trainable": true
+  },
+  "split": "test",
+  "data_range": 2.0,
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "checkpoint": "D:\\Cross-modal conversion\\runs_bridgerefine_v2\\A4_rgm_only\\best.pt",
+  "ours": {
+    "summary": {
+      "psnr": {
+        "mean": 20.334254244707488,
+        "std": 1.4561832176606626,
+        "median": 20.718731694519047,
+        "patients": 18
+      },
+      "ssim": {
+        "mean": 0.8002285603455618,
+        "std": 0.041394070885360984,
+        "median": 0.8068702058937789,
+        "patients": 18
+      },
+      "mae": {
+        "mean": 0.08983940145568975,
+        "std": 0.020111343746603706,
+        "median": 0.08215237938697273,
+        "patients": 18
+      },
+      "lpips": {
+        "mean": 0.09716012625538006,
+        "std": 0.021473712980879585,
+        "median": 0.0915853427155292,
+        "patients": 18
+      }
+    },
+    "slice_count": 3415,
+    "patient_count": 18,
+    "loss_note": "MAE is a normalized image error, not HU."
+  }
+}

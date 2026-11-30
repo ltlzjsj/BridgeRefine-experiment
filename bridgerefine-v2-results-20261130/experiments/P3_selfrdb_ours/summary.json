@@ -1,0 +1,48 @@
+{
+  "experiment": {
+    "experiment_id": "P3_selfrdb_ours",
+    "prior_type": "official_selfrdb",
+    "fusion_mode": "rgm",
+    "use_diff": true,
+    "lambda_wav": 0.3,
+    "pda_prob": 0.35,
+    "purpose": "Main proposed BridgeRefine model.",
+    "trainable": true
+  },
+  "split": "test",
+  "data_range": 2.0,
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "checkpoint": "D:\\Cross-modal conversion\\runs_bridgerefine_v2\\P3_selfrdb_ours\\best.pt",
+  "ours": {
+    "summary": {
+      "psnr": {
+        "mean": 20.44123213400938,
+        "std": 1.479128539466148,
+        "median": 20.773890951907998,
+        "patients": 18
+      },
+      "ssim": {
+        "mean": 0.7994304750871476,
+        "std": 0.04230174120188522,
+        "median": 0.8052902466282543,
+        "patients": 18
+      },
+      "mae": {
+        "mean": 0.09028771919858654,
+        "std": 0.019959399133548883,
+        "median": 0.08332138697437916,
+        "patients": 18
+      },
+      "lpips": {
+        "mean": 0.10700705501626591,
+        "std": 0.02325627149783294,
+        "median": 0.10392783346574308,
+        "patients": 18
+      }
+    },
+    "slice_count": 3415,
+    "patient_count": 18,
+    "loss_note": "MAE is a normalized image error, not HU."
+  }
+}

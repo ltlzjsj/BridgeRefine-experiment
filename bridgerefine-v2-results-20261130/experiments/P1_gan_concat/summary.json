@@ -1,0 +1,48 @@
+{
+  "experiment": {
+    "experiment_id": "P1_gan_concat",
+    "prior_type": "gan",
+    "fusion_mode": "concat",
+    "use_diff": false,
+    "lambda_wav": 0.0,
+    "pda_prob": 0.0,
+    "purpose": "Traditional two-stage GAN-prior baseline.",
+    "trainable": true
+  },
+  "split": "test",
+  "data_range": 2.0,
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "checkpoint": "D:\\Cross-modal conversion\\runs_bridgerefine_v2\\P1_gan_concat\\best.pt",
+  "ours": {
+    "summary": {
+      "psnr": {
+        "mean": 20.111788587081257,
+        "std": 1.5164097170511381,
+        "median": 20.369392847876483,
+        "patients": 18
+      },
+      "ssim": {
+        "mean": 0.7956968699522661,
+        "std": 0.04289607684280758,
+        "median": 0.8056278000510886,
+        "patients": 18
+      },
+      "mae": {
+        "mean": 0.09279789832492802,
+        "std": 0.021260758118531932,
+        "median": 0.08390957805451082,
+        "patients": 18
+      },
+      "lpips": {
+        "mean": 0.09204293100826035,
+        "std": 0.020714695642131756,
+        "median": 0.08636255841983863,
+        "patients": 18
+      }
+    },
+    "slice_count": 3415,
+    "patient_count": 18,
+    "loss_note": "MAE is a normalized image error, not HU."
+  }
+}

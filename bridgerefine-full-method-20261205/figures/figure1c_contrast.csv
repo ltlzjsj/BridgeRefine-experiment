@@ -1,0 +1,2 @@
+panel,patient,slice,center_x,center_y,disk_r,ring_inner_r,ring_outer_r,ct,reference_mri,SelfRDB,BridgeRefine
+c,V16,S125,51,53,4,10,14,-0.1697206199169159,0.33628398180007935,-0.12794438004493713,-0.04264599084854126

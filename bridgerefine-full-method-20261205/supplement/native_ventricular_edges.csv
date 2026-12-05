@@ -1,0 +1,13 @@
+patient,slice,y,side_on_screen,x_search_min,x_search_max,ref_edge_x,prior_edge_x,difference_px
+V02,S142,61,left,40,54,47,47,0
+V02,S142,61,right,73,85,76,76,0
+V02,S142,64,left,40,54,48,48,0
+V02,S142,64,right,73,85,77,77,0
+V02,S142,67,left,40,54,48,48,0
+V02,S142,67,right,73,85,77,77,0
+V12,S075,61,left,42,58,55,55,0
+V12,S075,61,right,65,82,70,70,0
+V12,S075,64,left,42,58,54,55,1
+V12,S075,64,right,65,82,71,70,-1
+V12,S075,67,left,42,58,53,54,1
+V12,S075,67,right,65,82,71,71,0

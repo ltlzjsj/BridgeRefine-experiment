@@ -1,0 +1,11 @@
+condition,candidate,baseline,metric,endpoint,patients,mean_delta,ci95_low,ci95_high
+clean,BridgeRefine,Concat,edge_distance_px,absolute,18,-0.027332221713176803,-0.13353207996408184,0.0769200136800465
+clean,BridgeRefine,Concat,ssim_01_reflect,absolute,18,0.00019024128205208997,-0.0010167173244949776,0.0012350757165263055
+local_shift_4px,BridgeRefine,Concat,edge_distance_px,absolute,18,-0.03055663607930919,-0.13348655755524116,0.06961280477458452
+local_shift_4px,BridgeRefine,Concat,edge_distance_px,change_from_clean,18,-0.0032244143661323862,-0.008687738052467042,0.0021468760188570572
+local_shift_4px,BridgeRefine,Concat,ssim_01_reflect,absolute,18,-0.00014151027895181127,-0.0014528889129811152,0.0010007440589520178
+local_shift_4px,BridgeRefine,Concat,ssim_01_reflect,change_from_clean,18,-0.00033175156100390124,-0.0005033742505860809,-0.0001635037277381468
+contrast_only,BridgeRefine,Concat,edge_distance_px,absolute,18,-0.035007312956376005,-0.1458410144690224,0.07125200909474134
+contrast_only,BridgeRefine,Concat,edge_distance_px,change_from_clean,18,-0.0076750912431992,-0.016633065269601812,-0.0003254041433238256
+contrast_only,BridgeRefine,Concat,ssim_01_reflect,absolute,18,-0.0011539873755378645,-0.002381168842581764,-0.00011089911561445716
+contrast_only,BridgeRefine,Concat,ssim_01_reflect,change_from_clean,18,-0.0013442286575899545,-0.0017293279385851203,-0.0009730449033201457

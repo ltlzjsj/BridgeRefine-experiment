@@ -1,0 +1,66 @@
+{
+  "BridgeRefine": {
+    "parameters": 4555401,
+    "torch_version": "2.11.0+cu128",
+    "cuda_version": "12.8",
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "bf16": true,
+    "pda": {
+      "target_prob": 0.2,
+      "warmup_epochs": 8,
+      "max_shift": 4
+    },
+    "effective_loss_weights": {
+      "lambda_l1": 1.0,
+      "lambda_ssim": 0.3,
+      "lambda_wav": 0.3,
+      "lambda_perc": 0.15,
+      "wav_alpha_low": 0.0,
+      "wav_alpha_high": 1.0
+    },
+    "schedule_epochs": 150,
+    "selection_metric": "composite",
+    "seed": 42,
+    "batch_size": 8,
+    "grad_accum_steps": 2,
+    "patience": 25,
+    "learning_rate": 0.0002,
+    "weight_decay": 0.0001,
+    "base_ch": 64,
+    "selected_epoch": 59,
+    "last_epoch": 84,
+    "checkpoint_sha256": "a7a10e00a0b6e3218a71c7e3a23d5bc25c1589dec1705b4cbf74f761bb2c2712"
+  },
+  "Concat": {
+    "parameters": 4725633,
+    "torch_version": "2.11.0+cu128",
+    "cuda_version": "12.8",
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "bf16": true,
+    "pda": {
+      "target_prob": 0.2,
+      "warmup_epochs": 8,
+      "max_shift": 4
+    },
+    "effective_loss_weights": {
+      "lambda_l1": 1.0,
+      "lambda_ssim": 0.3,
+      "lambda_wav": 0.3,
+      "lambda_perc": 0.15,
+      "wav_alpha_low": 0.0,
+      "wav_alpha_high": 1.0
+    },
+    "schedule_epochs": 150,
+    "selection_metric": "composite",
+    "seed": 42,
+    "batch_size": 8,
+    "grad_accum_steps": 2,
+    "patience": 25,
+    "learning_rate": 0.0002,
+    "weight_decay": 0.0001,
+    "base_ch": 64,
+    "selected_epoch": 62,
+    "last_epoch": 87,
+    "checkpoint_sha256": "1e3103c0846f31d814f46cfd18049de7becece2c0af2e595c188089a693f2453"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "split": "val",
+  "max_slices": null,
+  "experiment": {
+    "experiment_id": "P1_gan_v3_matched_concat_pda",
+    "prior_type": "gan",
+    "fusion_mode": "concat",
+    "use_diff": false,
+    "lambda_wav": 0.3,
+    "pda_prob": 0.2,
+    "purpose": "matched_concat_pda with the frozen gan prior.",
+    "trainable": true,
+    "lambda_l1": 1.0,
+    "lambda_ssim": 0.3,
+    "lambda_perc": 0.15,
+    "pda_warmup_epochs": 8,
+    "pda_max_shift": 4,
+    "selection_metric": "composite"
+  },
+  "checkpoint": "runs_bridgerefine_v2/P1_gan_v3_matched_concat_pda/best.pt",
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "seed": 42,
+  "conditions": [
+    {
+      "condition": "clean",
+      "patients": 18,
+      "slices": 3473,
+      "psnr_mean": 19.765284322682852,
+      "psnr_std": 1.3521242100654751,
+      "ssim_mean": 0.7820565276474918,
+      "ssim_std": 0.03833274666423498,
+      "mae_mean": 0.09966080879540402,
+      "mae_std": 0.01934880926899574,
+      "lpips_mean": 0.07886812262996487,
+      "lpips_std": 0.020165283484123706
+    },
+    {
+      "condition": "balanced_shift_2px",
+      "patients": 18,
+      "slices": 3473,
+      "psnr_mean": 19.61123992066998,
+      "psnr_std": 1.3056182298936605,
+      "ssim_mean": 0.7753006465815854,
+      "ssim_std": 0.037855034711129235,
+      "mae_mean": 0.10210267553999118,
+      "mae_std": 0.019221465965019977,
+      "lpips_mean": 0.08535407879652865,
+      "lpips_std": 0.0204220592723923
+    },
+    {
+      "condition": "balanced_shift_4px",
+      "patients": 18,
+      "slices": 3473,
+      "psnr_mean": 19.5193109132749,
+      "psnr_std": 1.2752393009051264,
+      "ssim_mean": 0.7711688053404429,
+      "ssim_std": 0.03710941915396264,
+      "mae_mean": 0.10368151740884332,
+      "mae_std": 0.019128059195174744,
+      "lpips_mean": 0.08732759308378772,
+      "lpips_std": 0.020299114189726426
+    },
+    {
+      "condition": "balanced_shift_6px",
+      "patients": 18,
+      "slices": 3473,
+      "psnr_mean": 19.044267564825507,
+      "psnr_std": 1.2182093669657068,
+      "ssim_mean": 0.7544499209381308,
+      "ssim_std": 0.036390478113708054,
+      "mae_mean": 0.10991734206055646,
+      "mae_std": 0.019517856213486798,
+      "lpips_mean": 0.09152191750733871,
+      "lpips_std": 0.020296198847680223
+    }
+  ]
+}

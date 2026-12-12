@@ -1,0 +1,19 @@
+{
+  "priors": [
+    "GAN",
+    "BBDM"
+  ],
+  "methods": [
+    "gate",
+    "concat"
+  ],
+  "split": "val",
+  "conditions": [
+    "clean",
+    "balanced_shift_2px",
+    "balanced_shift_4px",
+    "balanced_shift_6px"
+  ],
+  "seed": 42,
+  "after": "completed"
+}

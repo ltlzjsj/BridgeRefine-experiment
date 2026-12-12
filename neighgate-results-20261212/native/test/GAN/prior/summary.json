@@ -1,0 +1,54 @@
+{
+  "experiment": {
+    "experiment_id": "P1_gan_v3_prior_only",
+    "prior_type": "gan",
+    "fusion_mode": null,
+    "use_diff": false,
+    "lambda_wav": 0.0,
+    "pda_prob": 0.0,
+    "purpose": "prior_only with the frozen gan prior.",
+    "trainable": false,
+    "lambda_l1": 1.0,
+    "lambda_ssim": 0.5,
+    "lambda_perc": 0.02,
+    "pda_warmup_epochs": 0,
+    "pda_max_shift": 2,
+    "selection_metric": "psnr"
+  },
+  "split": "test",
+  "data_range": 2.0,
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "checkpoint": null,
+  "ours": {
+    "summary": {
+      "psnr": {
+        "mean": 19.397029520347555,
+        "std": 1.4837910042386713,
+        "median": 19.779155182525876,
+        "patients": 18
+      },
+      "ssim": {
+        "mean": 0.7782671254130089,
+        "std": 0.04602089682543658,
+        "median": 0.7859775298580587,
+        "patients": 18
+      },
+      "mae": {
+        "mean": 0.10016322144701552,
+        "std": 0.02352885768544171,
+        "median": 0.09183410679401474,
+        "patients": 18
+      },
+      "lpips": {
+        "mean": 0.07137790778621617,
+        "std": 0.018340744725376147,
+        "median": 0.06514654665968517,
+        "patients": 18
+      }
+    },
+    "slice_count": 3415,
+    "patient_count": 18,
+    "loss_note": "MAE is a normalized image error, not HU."
+  }
+}

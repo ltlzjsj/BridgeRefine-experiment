@@ -1,0 +1,54 @@
+{
+  "experiment": {
+    "experiment_id": "P2_reference_bbdm_v3_offset_gate_pda",
+    "prior_type": "reference_bbdm",
+    "fusion_mode": "rgm_offset",
+    "use_diff": true,
+    "lambda_wav": 0.3,
+    "pda_prob": 0.2,
+    "purpose": "offset_gate_pda with the frozen reference_bbdm prior.",
+    "trainable": true,
+    "lambda_l1": 1.0,
+    "lambda_ssim": 0.3,
+    "lambda_perc": 0.15,
+    "pda_warmup_epochs": 8,
+    "pda_max_shift": 4,
+    "selection_metric": "composite"
+  },
+  "split": "test",
+  "data_range": 2.0,
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "checkpoint": "runs_bridgerefine_v2/P2_reference_bbdm_v3_offset_gate_pda/best.pt",
+  "ours": {
+    "summary": {
+      "psnr": {
+        "mean": 20.223828254206623,
+        "std": 1.43942877126458,
+        "median": 20.654411179415263,
+        "patients": 18
+      },
+      "ssim": {
+        "mean": 0.798338005983905,
+        "std": 0.04130683166360049,
+        "median": 0.8097590927579422,
+        "patients": 18
+      },
+      "mae": {
+        "mean": 0.09024781721539347,
+        "std": 0.02064915673213648,
+        "median": 0.07994237937415208,
+        "patients": 18
+      },
+      "lpips": {
+        "mean": 0.07437799003407453,
+        "std": 0.018378984619275663,
+        "median": 0.06964137990613879,
+        "patients": 18
+      }
+    },
+    "slice_count": 3415,
+    "patient_count": 18,
+    "loss_note": "MAE is a normalized image error, not HU."
+  }
+}

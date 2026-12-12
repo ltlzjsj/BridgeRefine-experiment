@@ -1,0 +1,16 @@
+{
+  "device": "cpu",
+  "steps": 200,
+  "checkpoint_sha256": "181346996e9b2cdc369d1906f565c7d4557ab03f7233ef121885dbb022b53daa",
+  "split": "val",
+  "index": 96,
+  "shape": [
+    1,
+    1,
+    128,
+    128
+  ],
+  "low": -0.9941498041152954,
+  "high": 1.0,
+  "std": 0.674686074256897
+}

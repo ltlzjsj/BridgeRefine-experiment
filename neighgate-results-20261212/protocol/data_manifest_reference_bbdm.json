@@ -1,0 +1,79 @@
+{
+  "bundle_root": "../..",
+  "split_file": "checkpoints/selfrdb/patient_split.json",
+  "data_root": "data_slices",
+  "source_root": "brain",
+  "image_size": 128,
+  "data_range": "auto",
+  "splits": {
+    "train": {
+      "ct": "experiments/patent_reliability_20261113/cache/common/train_ct.npy",
+      "gt": "experiments/patent_reliability_20261113/cache/common/train_mr.npy",
+      "names": "experiments/patent_reliability_20261113/cache/common/train_names.json",
+      "priors": {
+        "gan": {
+          "path": "experiments/controls/cache/pix2pix_prior_train.npy",
+          "names": "experiments/controls/cache/names_train.json"
+        },
+        "bbdm": {
+          "path": "experiments/patent_reliability_20261113/cache/2x1/train_coarse.npy",
+          "names": "experiments/patent_reliability_20261113/cache/common/train_names.json"
+        },
+        "official_selfrdb": {
+          "path": "official_selfrdb/prior_cache/official_train.npy",
+          "names": "official_selfrdb/prior_cache/official_train_names.json"
+        },
+        "reference_bbdm": {
+          "path": "runs_bridgerefine_v2/multi_prior_offset/reference_bbdm_cache/train.npy",
+          "names": "runs_bridgerefine_v2/multi_prior_offset/reference_bbdm_cache/train_names.json"
+        }
+      }
+    },
+    "val": {
+      "ct": "experiments/patent_reliability_20261113/cache/common/val_ct.npy",
+      "gt": "experiments/patent_reliability_20261113/cache/common/val_mr.npy",
+      "names": "experiments/patent_reliability_20261113/cache/common/val_names.json",
+      "priors": {
+        "gan": {
+          "path": "experiments/controls/cache/pix2pix_prior_val.npy",
+          "names": "experiments/controls/cache/names_val.json"
+        },
+        "bbdm": {
+          "path": "experiments/patent_reliability_20261113/cache/2x1/val_coarse.npy",
+          "names": "experiments/patent_reliability_20261113/cache/common/val_names.json"
+        },
+        "official_selfrdb": {
+          "path": "official_selfrdb/prior_cache/official_val.npy",
+          "names": "official_selfrdb/prior_cache/official_val_names.json"
+        },
+        "reference_bbdm": {
+          "path": "runs_bridgerefine_v2/multi_prior_offset/reference_bbdm_cache/val.npy",
+          "names": "runs_bridgerefine_v2/multi_prior_offset/reference_bbdm_cache/val_names.json"
+        }
+      }
+    },
+    "test": {
+      "ct": "experiments/patent_reliability_20261113/cache/common/test_ct.npy",
+      "gt": "experiments/patent_reliability_20261113/cache/common/test_mr.npy",
+      "names": "experiments/patent_reliability_20261113/cache/common/test_names.json",
+      "priors": {
+        "gan": {
+          "path": "experiments/controls/cache/pix2pix_prior_test.npy",
+          "names": "experiments/controls/cache/names_test.json"
+        },
+        "bbdm": {
+          "path": "experiments/patent_reliability_20261113/cache/2x1/test_coarse.npy",
+          "names": "experiments/patent_reliability_20261113/cache/common/test_names.json"
+        },
+        "official_selfrdb": {
+          "path": "official_selfrdb/prior_cache/official_test.npy",
+          "names": "official_selfrdb/prior_cache/official_test_names.json"
+        },
+        "reference_bbdm": {
+          "path": "runs_bridgerefine_v2/multi_prior_offset/reference_bbdm_cache/test.npy",
+          "names": "runs_bridgerefine_v2/multi_prior_offset/reference_bbdm_cache/test_names.json"
+        }
+      }
+    }
+  }
+}

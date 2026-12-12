@@ -1,0 +1,10 @@
+prior,method,experiment
+GAN,prior,P1_gan_v3_prior_only
+GAN,gate,P1_gan_v3_offset_gate_pda
+GAN,concat,P1_gan_v3_matched_concat_pda
+BBDM,prior,P2_reference_bbdm_v3_prior_only
+BBDM,gate,P2_reference_bbdm_v3_offset_gate_pda
+BBDM,concat,P2_reference_bbdm_v3_matched_concat_pda
+SelfRDB,prior,A0_prior_only
+SelfRDB,gate,A6_v3_offset_gate_pda
+SelfRDB,concat,A2_v3_matched_concat_pda

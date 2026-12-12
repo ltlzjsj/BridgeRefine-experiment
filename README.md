@@ -1,5 +1,11 @@
 # BridgeRefine experiments
 
+## NeighGate 中英文初稿与最终实验 · 2026-12-12
+
+[中文 Word 初稿](neighgate-results-20261212/manuscript/The_Visual_Computer_NeighGate_ZH.docx) · [English Word manuscript](neighgate-results-20261212/manuscript/The_Visual_Computer_NeighGate.docx) · [结果目录与数据说明](neighgate-results-20261212/)
+
+本版使用论文新名称 NeighGate，报告 GAN、BBDM 和 SelfRDB 三种先验的内部测试、同条件拼接对照及验证集错位实验。[内部测试主表](neighgate-results-20261212/tables/test_means.csv) · [错位配对统计](neighgate-results-20261212/tables/paired_shifts.csv)
+
 ## 脑部 CT 到 MRI 合成 · 2026-12-05
 
 [论文实验结果与中文说明](bridgerefine-full-method-20261205/) · [English results and protocol](bridgerefine-full-method-20261205/PROTOCOL.md)

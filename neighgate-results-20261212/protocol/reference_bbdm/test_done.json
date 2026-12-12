@@ -1,0 +1,18 @@
+{
+  "protocol": {
+    "checkpoint_sha256": "181346996e9b2cdc369d1906f565c7d4557ab03f7233ef121885dbb022b53daa",
+    "revision": "02c3b13c9f9dfab0853e32123100680a0640c4ed",
+    "config_source_sha256": "d03e938390ea0c3dfa578cc8012e82983814e68c291b896c7ae8dfd885fa2a0e",
+    "split": "test",
+    "ct_sha256": "6dcfeb436c83d8f7f727f2b73589d91e26a05f04a9dde081bb2d7ae08a5cf888",
+    "names_sha256": "7603c4961bf8f9b765cf977c067526a6ef9eac27bf692f373b77a5c33da445ef",
+    "batch": 4,
+    "device": "cuda",
+    "steps": 200,
+    "dtype": "float32",
+    "seed_start": 620000,
+    "seed_rule": "seed_start + batch start index"
+  },
+  "slices": 3415,
+  "sha256": "329d38ad166c16aed803e05b48f616c9c4932a91a3ddfedb0bbd0e99a174081d"
+}

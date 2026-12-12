@@ -1,0 +1,54 @@
+{
+  "experiment": {
+    "experiment_id": "A2_v3_matched_concat_pda",
+    "prior_type": "official_selfrdb",
+    "fusion_mode": "concat",
+    "use_diff": false,
+    "lambda_wav": 0.3,
+    "pda_prob": 0.2,
+    "purpose": "Concat with the same degradation schedule and loss as A6.",
+    "trainable": true,
+    "lambda_l1": 1.0,
+    "lambda_ssim": 0.3,
+    "lambda_perc": 0.15,
+    "pda_warmup_epochs": 8,
+    "pda_max_shift": 4,
+    "selection_metric": "composite"
+  },
+  "split": "test",
+  "data_range": 2.0,
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "checkpoint": "runs_bridgerefine_v2/A2_v3_matched_concat_pda/best.pt",
+  "ours": {
+    "summary": {
+      "psnr": {
+        "mean": 20.224171732874165,
+        "std": 1.4636118006389987,
+        "median": 20.50458426671854,
+        "patients": 18
+      },
+      "ssim": {
+        "mean": 0.8000387304913753,
+        "std": 0.04201220317857241,
+        "median": 0.8076300981134295,
+        "patients": 18
+      },
+      "mae": {
+        "mean": 0.08911323963735684,
+        "std": 0.020730700158115276,
+        "median": 0.08141518927024977,
+        "patients": 18
+      },
+      "lpips": {
+        "mean": 0.0710197357216418,
+        "std": 0.01840306090783554,
+        "median": 0.06592353882678628,
+        "patients": 18
+      }
+    },
+    "slice_count": 3415,
+    "patient_count": 18,
+    "loss_note": "MAE is a normalized image error, not HU."
+  }
+}

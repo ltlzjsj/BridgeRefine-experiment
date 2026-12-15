@@ -1,5 +1,0 @@
-*.csv text eol=lf
-*.md text eol=lf
-*.py text eol=lf
-SHA256SUMS text eol=lf
-.gitattributes text eol=lf

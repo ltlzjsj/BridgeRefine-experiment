@@ -1,0 +1,7 @@
+model,scope,input_size,device,dtype,batch,warmup,loops,median_ms,p95_ms,peak_allocated_mib,parameters
+P1_gan_v3_offset_gate_pda,refiner_only_cached_prior,128,NVIDIA GeForce RTX 5060 Laptop GPU,float32,1,50,200,10.400499995739665,12.36437499828753,71.1064453125,4555401
+P2_reference_bbdm_v3_offset_gate_pda,refiner_only_cached_prior,128,NVIDIA GeForce RTX 5060 Laptop GPU,float32,1,50,200,10.568350007815752,12.395600012678186,71.1064453125,4555401
+A6_v3_offset_gate_pda,refiner_only_cached_prior,128,NVIDIA GeForce RTX 5060 Laptop GPU,float32,1,50,200,10.706450004363433,12.702599994372576,71.1064453125,4555401
+C0_v3_ct_only,CT_to_MRI_forward,128,NVIDIA GeForce RTX 5060 Laptop GPU,float32,1,50,200,7.8982500017446,16.14911500000744,71.75,4725633
+S2_v4_single_matched,CT_to_MRI_forward,128,NVIDIA GeForce RTX 5060 Laptop GPU,float32,1,50,200,5.605599995760713,6.239729999651898,75.24462890625,4733281
+S4_v4_direction,CT_to_MRI_forward,128,NVIDIA GeForce RTX 5060 Laptop GPU,float32,1,50,200,8.062799999606796,9.267794996412702,71.75,4725633
